@@ -1,0 +1,1 @@
+package com.campusconnect.assignment.dto; import jakarta.validation.constraints.*; import java.time.LocalDateTime; public record AssignmentRequest(@NotBlank String title,String description,@NotNull Long subjectId,@NotNull Long facultyId,@NotNull LocalDateTime dueDate,@NotNull @Min(1) Integer maxMarks){}

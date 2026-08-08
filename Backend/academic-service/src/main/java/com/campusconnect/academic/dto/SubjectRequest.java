@@ -1,0 +1,1 @@
+package com.campusconnect.academic.dto; import jakarta.validation.constraints.*; public record SubjectRequest(@NotBlank @Size(max=20) String code,@NotBlank @Size(max=100) String name,@NotNull @Min(1) Integer credits){}

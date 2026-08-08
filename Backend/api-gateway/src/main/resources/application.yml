@@ -1,0 +1,24 @@
+spring:
+  application.name: api-gateway
+  cloud:
+    gateway:
+      routes:
+        - id: auth-service
+          uri: lb://AUTH-SERVICE
+          predicates: [Path=/api/auth/**]
+          filters: [StripPrefix=1]
+        - id: academic-service
+          uri: lb://ACADEMIC-SERVICE
+          predicates: ["Path=/api/student/**,/api/faculty/**,/api/academic/**"]
+          filters: [StripPrefix=1]
+        - id: assignment-service
+          uri: lb://ASSIGNMENT-SERVICE
+          predicates: ["Path=/api/assignments/**,/api/notes/**"]
+          filters: [StripPrefix=1]
+        - id: notice-service
+          uri: lb://NOTICE-SERVICE
+          predicates: [Path=/api/notices/**]
+          filters: [StripPrefix=1]
+server.port: 8080
+eureka.client.service-url.defaultZone: http://localhost:8761/eureka/
+app.jwt.secret: CampusConnectJwtSecretKeyForLocalDevelopmentOnly2026

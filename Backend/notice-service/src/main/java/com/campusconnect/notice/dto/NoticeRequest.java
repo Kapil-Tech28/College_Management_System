@@ -1,0 +1,1 @@
+package com.campusconnect.notice.dto; import jakarta.validation.constraints.*; public record NoticeRequest(@NotBlank @Size(max=200) String title,@NotBlank String content,@NotBlank @Pattern(regexp="ALL|FACULTY|STUDENT") String targetAudience,@NotNull Long createdByUserId){}

@@ -1,0 +1,1 @@
+package com.campusconnect.academic.repository; import org.springframework.data.jpa.repository.JpaRepository; import com.campusconnect.academic.entity.Faculty; public interface FacultyRepository extends JpaRepository<Faculty,Long>{}

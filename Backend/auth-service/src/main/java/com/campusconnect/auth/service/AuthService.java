@@ -1,0 +1,1 @@
+package com.campusconnect.auth.service; import com.campusconnect.auth.dto.*; import java.util.List; public interface AuthService{LoginResponse login(LoginRequest request); UserResponse createUser(CreateUserRequest request); List<UserResponse> listUsers(); void deleteUser(Long id);}

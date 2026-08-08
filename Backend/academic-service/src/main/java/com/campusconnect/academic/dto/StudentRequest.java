@@ -1,0 +1,1 @@
+package com.campusconnect.academic.dto; import jakarta.validation.constraints.*; public record StudentRequest(@NotNull Long userId,@NotBlank @Size(max=50) String rollNumber,@NotNull Long branchId,@NotNull Long semesterId){}

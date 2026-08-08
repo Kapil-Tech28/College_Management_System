@@ -1,0 +1,1 @@
+package com.campusconnect.academic.dto; import jakarta.validation.constraints.*; public record FacultySubjectRequest(@NotNull Long facultyId,@NotNull Long subjectId,@NotNull Long branchId,@NotNull Long semesterId){}
